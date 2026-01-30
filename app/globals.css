@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Georgia', serif;
+  background-color: #F5F5DC;
+  color: #654321;
+}
+
+.cafe-card {
+  @apply bg-white rounded-lg shadow-lg p-6 border-2 border-cafe-brown;
+}
+
+.cafe-button {
+  @apply bg-cafe-brown text-cafe-cream px-6 py-3 rounded-lg font-semibold hover:bg-cafe-dark transition-colors;
+}
